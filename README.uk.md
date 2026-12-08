@@ -7,6 +7,7 @@
   <a href="https://github.com/kxljvy/Axion/releases"><img src="https://img.shields.io/github/downloads/kxljvy/Axion/total?label=завантажень&color=5B95F9" alt="Завантажень"></a>
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-5B95F9" alt="Windows 10 | 11">
   <img src="https://img.shields.io/badge/оновлення-підписані-3FCF7A" alt="Підписані оновлення">
+   <a href="https://www.virustotal.com/gui/file/57997c8e7747a45c4c5de726ef09e04deb34b0ea1fc0154f6623f10a88704531"><img src="https://img.shields.io/badge/VirusTotal-перевірено-3FCF7A" alt="VirusTotal"></a>
 </p>
 
 <h3 align="center">
