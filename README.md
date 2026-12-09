@@ -1,13 +1,13 @@
 <p align="right"><b>English</b>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="README.uk.md">Українська</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="README.ru.md">Русский</a></p>
 
-<p align="center"><img src="docs/hero-en.png" alt="Axion — PC booster for gamers"></p>
+<p align="center"><img src="docs/en/hero.png" alt="Axion — PC booster for gamers"></p>
 
 <p align="center">
   <a href="https://github.com/kxljvy/Axion/releases/latest"><img src="https://img.shields.io/github/v/release/kxljvy/Axion?label=version&color=5B95F9" alt="Version"></a>
   <a href="https://github.com/kxljvy/Axion/releases"><img src="https://img.shields.io/github/downloads/kxljvy/Axion/total?color=5B95F9" alt="Downloads"></a>
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-5B95F9" alt="Windows 10 | 11">
   <img src="https://img.shields.io/badge/updates-signed-3FCF7A" alt="Signed updates">
-   <a href="https://www.virustotal.com/gui/file/57997c8e7747a45c4c5de726ef09e04deb34b0ea1fc0154f6623f10a88704531"><img src="https://img.shields.io/badge/VirusTotal-checked-3FCF7A" alt="VirusTotal"></a>
+   <a href="https://www.virustotal.com/gui/file/103696986a86e0894a98d1d989b8904026fdf109267d6ea314d661c9c2d34059"><img src="https://img.shields.io/badge/VirusTotal-checked-3FCF7A" alt="VirusTotal"></a>
 </p>
 
 <h3 align="center">
@@ -22,20 +22,20 @@
 
 <br>
 
-## What's new in 1.14
+## What's new in 1.17
 
 <table>
 <tr>
-<td width="50%" valign="top"><b>New look</b><br>Tabs on top, blueprint-style pages, a drawing of <i>your</i> PC on Overview with your CPU, graphics card, memory and board. Charts with a grid, axes and stutter markers.</td>
-<td width="50%" valign="top"><b>Four styles</b><br>Graphite, Arctic, Cyber and Berry — each with its own colors and its own drawing of the PC.</td>
+<td width="50%" valign="top"><b>Frame-time chart</b><br>Switch the game report between frames per second and frame time — every spike is a stutter. Compare with <i>any</i> earlier session, and see your smoothest session and what was different then.</td>
+<td width="50%" valign="top"><b>Cautious mode</b><br>For strict anti-cheats (Valorant, new Call of Duty, FACEIT): no frame recording and no overlay during that game — switched on per game.</td>
 </tr>
 <tr>
-<td valign="top"><b>Capsule</b><br>A panel at the top edge of the screen (<kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>P</kbd>): music, per-app volume, Wi‑Fi and Bluetooth, Silence, screenshot, sleep and shutdown timer, Prepare for a game.</td>
-<td valign="top"><b>Smarter game report</b><br>What limited FPS — the graphics card, the CPU or a cap — a smoothness score out of 100 and a comparison with your previous game.</td>
+<td valign="top"><b>Battery without vendor apps</b><br>Wireless Logitech mice and keyboards (LIGHTSPEED / Unifying) without G HUB, Razer without Synapse — next to controllers and Bluetooth headsets.</td>
+<td valign="top"><b>RGB lighting</b><br>One colour for the motherboard, coolers, memory and peripherals — theme colour, white, dimmed or off — through the free OpenRGB.</td>
 </tr>
 <tr>
-<td valign="top"><b>Upgrade advice</b><br>Based on your own games: what to buy, what fits your motherboard, and what isn't worth replacing. Free steps first.</td>
-<td valign="top"><b>Monitor and battery</b><br>Is the monitor really at 144/165 Hz? Battery of controllers and Bluetooth headsets — with a reminder before a game.</td>
+<td valign="top"><b>Why is it slow right now?</b><br>A two-second snapshot: what loads the CPU, memory and disk, and whether the hardware is overheating — in plain words.</td>
+<td valign="top"><b>A living PC and a softer look</b><br>The Overview PC is alive: fans spin at the real speed, the graphics card changes colour with temperature, hover a part for live numbers. Rounded cards, a fifth light style, a laptop drawing for laptops.</td>
 </tr>
 </table>
 
@@ -43,7 +43,7 @@
 
 Recording starts when a game starts and stops when it closes. Axion never touches the game process — it watches the system around it.
 
-<p align="center"><img src="docs/report.png" alt="Game report"></p>
+<p align="center"><img src="docs/en/report.png" alt="Game report"></p>
 
 | | |
 |---|---|
@@ -51,14 +51,15 @@ Recording starts when a game starts and stops when it closes. Axion never touche
 | **Why it stuttered** | each stutter explained: which program loaded the disk or CPU, memory, heat |
 | **What limited FPS** | the graphics card, the CPU or a cap — and what will actually help in this case |
 | **Network** | ping, jitter, packet loss — and whether the lag came from this PC or from the network |
-| **Comparison** | this game next to the previous one |
+| **Frame time** | a frame-time chart where every spike is a stutter |
+| **Comparison** | this game next to any earlier one, plus your smoothest session and what was different |
 
 ## Your games in one place
 
 <table>
 <tr>
-<td width="50%"><img src="docs/library.png" alt="Game library"></td>
-<td width="50%"><img src="docs/pros.png" alt="Pro settings"></td>
+<td width="50%"><img src="docs/en/library.png" alt="Game library"></td>
+<td width="50%"><img src="docs/en/pros.png" alt="Pro settings"></td>
 </tr>
 <tr>
 <td valign="top"><b>Library.</b> Steam, Epic Games and Riot games are found by themselves. Click a cover: FPS cap for your monitor, graphics presets with an FPS forecast, Steam launch options, backup of settings and saves.</td>
@@ -70,37 +71,41 @@ Recording starts when a game starts and stops when it closes. Axion never touche
 
 <table>
 <tr>
-<td width="50%"><img src="docs/home.png" alt="Overview"></td>
-<td width="50%"><img src="docs/hardware.png" alt="Hardware"></td>
+<td width="50%"><img src="docs/en/home.png" alt="Overview"></td>
+<td width="50%"><img src="docs/en/hardware.png" alt="Hardware"></td>
 </tr>
 <tr>
 <td valign="top"><b>Overview.</b> Your PC as a drawing, live load chart, a 0–100 readiness score and <b>Prepare for a game</b> — fixes everything that can be fixed safely.</td>
-<td valign="top"><b>Hardware.</b> Monitor refresh rate, device battery, upgrade advice, mouse polling test, GPU presets (Quiet / Cooler / Overclock) and fan curves.</td>
+<td valign="top"><b>Hardware.</b> Monitor refresh rate, battery of mice, keyboards and controllers, RGB lighting, upgrade advice, mouse polling test, GPU presets (Quiet / Cooler / Overclock) and fan curves.</td>
 </tr>
 </table>
 
 ## Capsule
 
-<p align="center"><img src="docs/capsule.png" width="760" alt="Capsule"></p>
+<p align="center"><img src="docs/en/capsule.png" width="760" alt="Capsule"></p>
 
 <p align="center"><kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>P</kbd> or move the mouse to the top edge of the screen. It never pops up by itself during a game.</p>
 
-## Four styles
+## Five styles
 
 <table>
 <tr>
-<td width="50%"><img src="docs/style-graphite.png" alt="Graphite"><br><p align="center"><b>Graphite</b></p></td>
-<td width="50%"><img src="docs/style-arctic.png" alt="Arctic"><br><p align="center"><b>Arctic</b></p></td>
+<td width="50%"><img src="docs/en/style-graphite.png" alt="Graphite"><br><p align="center"><b>Graphite</b></p></td>
+<td width="50%"><img src="docs/en/style-arctic.png" alt="Arctic"><br><p align="center"><b>Arctic</b></p></td>
 </tr>
 <tr>
-<td><img src="docs/style-cyber.png" alt="Cyber"><br><p align="center"><b>Cyber</b></p></td>
-<td><img src="docs/style-berry.png" alt="Berry"><br><p align="center"><b>Berry</b></p></td>
+<td><img src="docs/en/style-cyber.png" alt="Cyber"><br><p align="center"><b>Cyber</b></p></td>
+<td><img src="docs/en/style-berry.png" alt="Berry"><br><p align="center"><b>Berry</b></p></td>
+</tr>
+<tr>
+<td><img src="docs/en/style-light.png" alt="Light"><br><p align="center"><b>Light</b></p></td>
+<td valign="middle"><p align="center">Each style has its own colours and its own drawing of the PC — on laptops, a laptop.</p></td>
 </tr>
 </table>
 
 ## Clips, screenshots, overlay
 
-<p align="center"><img src="docs/clips.png" alt="Clips"></p>
+<p align="center"><img src="docs/en/clips.png" alt="Clips"></p>
 
 - **Clips:** <kbd>Alt</kbd>+<kbd>F9</kbd> saves the last minutes; in Dota 2 and CS2 highlights are saved automatically; one video of the whole match; compress for Discord in one click.
 - **Screenshots:** <kbd>Print Screen</kbd> works in games too; <kbd>Shift</kbd>+<kbd>Print Screen</kbd> translates text on the screen.
@@ -152,6 +157,12 @@ It depends on what holds your PC back — and the report shows exactly that. Typ
 <summary><b>What if a setting makes things worse?</b></summary>
 <br>
 Every section has <b>Undo</b> / <b>Restore</b>. Game configs have up to 10 saved versions; uninstalling Axion restores Windows settings.
+</details>
+
+<details>
+<summary><b>An antivirus on VirusTotal flags Axion. Is it a virus?</b></summary>
+<br>
+No. Every release is checked on VirusTotal (link in the badge above): almost all scanners find nothing, and one or two flag it "by similarity" (heuristics) — usually because Axion contains a miner and Discord-stealer scanner and changes Windows and Defender settings, as a game booster does. These are false positives. The installer's SHA-256 in each release lets you check you have the original file.
 </details>
 
 <details>

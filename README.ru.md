@@ -1,13 +1,13 @@
 <p align="right"><a href="README.md">English</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="README.uk.md">Українська</a>&nbsp;&nbsp;·&nbsp;&nbsp;<b>Русский</b></p>
 
-<p align="center"><img src="docs/hero-ru.png" alt="Axion — бустер ПК для игр"></p>
+<p align="center"><img src="docs/ru/hero.png" alt="Axion — бустер ПК для игр"></p>
 
 <p align="center">
   <a href="https://github.com/kxljvy/Axion/releases/latest"><img src="https://img.shields.io/github/v/release/kxljvy/Axion?label=версия&color=5B95F9" alt="Версия"></a>
   <a href="https://github.com/kxljvy/Axion/releases"><img src="https://img.shields.io/github/downloads/kxljvy/Axion/total?label=загрузок&color=5B95F9" alt="Загрузок"></a>
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-5B95F9" alt="Windows 10 | 11">
   <img src="https://img.shields.io/badge/обновления-подписаны-3FCF7A" alt="Подписанные обновления">
-   <a href="https://www.virustotal.com/gui/file/57997c8e7747a45c4c5de726ef09e04deb34b0ea1fc0154f6623f10a88704531"><img src="https://img.shields.io/badge/VirusTotal-проверено-3FCF7A" alt="VirusTotal"></a>
+   <a href="https://www.virustotal.com/gui/file/103696986a86e0894a98d1d989b8904026fdf109267d6ea314d661c9c2d34059"><img src="https://img.shields.io/badge/VirusTotal-проверено-3FCF7A" alt="VirusTotal"></a>
 </p>
 
 <h3 align="center">
@@ -22,20 +22,20 @@
 
 <br>
 
-## Что нового в 1.14
+## Что нового в 1.17
 
 <table>
 <tr>
-<td width="50%" valign="top"><b>Новый вид</b><br>Вкладки сверху, страницы в стиле чертежа, рисунок <i>вашего</i> ПК на «Обзоре» с процессором, видеокартой, памятью и платой. Графики с сеткой, осями и отметками фризов.</td>
-<td width="50%" valign="top"><b>Четыре стиля</b><br>Графит, Арктика, Кибер и Ягода — у каждого свои цвета и свой рисунок ПК.</td>
+<td width="50%" valign="top"><b>График времени кадра</b><br>Отчёт игры переключается между кадрами в секунду и временем кадра — каждый всплеск означает фриз. Сравнение с <i>любой</i> прошлой игрой, а также самая плавная игра и чем она отличалась.</td>
+<td width="50%" valign="top"><b>Осторожный режим</b><br>Для строгих античитов (Valorant, новый Call of Duty, FACEIT): во время такой игры без записи кадров и без оверлея — включается отдельно для каждой игры.</td>
 </tr>
 <tr>
-<td valign="top"><b>Капсула</b><br>Панель у верхнего края экрана (<kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>P</kbd>): музыка, громкость каждой программы, Wi‑Fi и Bluetooth, «Тишина», снимок, сон и выключение по таймеру, «Подготовить к игре».</td>
-<td valign="top"><b>Умнее отчёт игры</b><br>Что ограничивало FPS — видеокарта, процессор или лимит, — плавность из 100 и сравнение с предыдущей игрой.</td>
+<td valign="top"><b>Заряд без фирменных программ</b><br>Беспроводные мыши и клавиатуры Logitech (LIGHTSPEED / Unifying) без G HUB, Razer без Synapse — рядом с геймпадами и Bluetooth-наушниками.</td>
+<td valign="top"><b>RGB-подсветка</b><br>Один цвет на плату, кулеры, память и периферию — цвет темы, белый, приглушённый или выключено — через бесплатную OpenRGB.</td>
 </tr>
 <tr>
-<td valign="top"><b>Совет по апгрейду</b><br>По вашим играм: что купить, что встанет в вашу плату и что менять не стоит. Сначала — бесплатные шаги.</td>
-<td valign="top"><b>Монитор и заряд</b><br>Действительно ли монитор работает на 144/165 Гц? Заряд геймпадов и Bluetooth-наушников — с напоминанием перед игрой.</td>
+<td valign="top"><b>Почему сейчас тормозит?</b><br>Срез за две секунды: что грузит процессор, память и диск, не греется ли железо — простыми словами.</td>
+<td valign="top"><b>«Живой ПК» и мягкий вид</b><br>ПК на «Обзоре» оживает: вентиляторы крутятся с реальными оборотами, видеокарта меняет цвет от температуры, наведите на деталь — живые цифры. Скруглённые карточки, пятый светлый стиль, ноутбук для ноутбуков.</td>
 </tr>
 </table>
 
@@ -43,7 +43,7 @@
 
 Запись начинается, когда запускается игра, и останавливается, когда она закрывается. Axion никогда не трогает процесс игры — он следит за системой вокруг неё.
 
-<p align="center"><img src="docs/report.png" alt="Отчёт игры"></p>
+<p align="center"><img src="docs/ru/report.png" alt="Отчёт игры"></p>
 
 | | |
 |---|---|
@@ -51,14 +51,15 @@
 | **Почему был фриз** | объяснение каждого: какая программа грузила диск или процессор, память, нагрев |
 | **Что ограничивало FPS** | видеокарта, процессор или лимит — и что действительно поможет именно здесь |
 | **Сеть** | пинг, джиттер, потери пакетов — и был ли лаг из-за этого ПК или из-за сети |
-| **Сравнение** | эта игра рядом с предыдущей |
+| **Время кадра** | график времени кадра, где каждый всплеск — фриз |
+| **Сравнение** | эта игра рядом с любой прошлой, самая плавная игра и чем она отличалась |
 
 ## Все игры в одном месте
 
 <table>
 <tr>
-<td width="50%"><img src="docs/library.png" alt="Библиотека игр"></td>
-<td width="50%"><img src="docs/pros.png" alt="Настройки профи"></td>
+<td width="50%"><img src="docs/ru/library.png" alt="Библиотека игр"></td>
+<td width="50%"><img src="docs/ru/pros.png" alt="Настройки профи"></td>
 </tr>
 <tr>
 <td valign="top"><b>Библиотека.</b> Игры Steam, Epic Games и Riot находятся сами. Нажмите на обложку: лимит FPS под ваш монитор, наборы графики с прогнозом FPS, параметры запуска Steam, бэкап настроек и сохранений.</td>
@@ -70,37 +71,41 @@
 
 <table>
 <tr>
-<td width="50%"><img src="docs/home.png" alt="Обзор"></td>
-<td width="50%"><img src="docs/hardware.png" alt="Железо"></td>
+<td width="50%"><img src="docs/ru/home.png" alt="Обзор"></td>
+<td width="50%"><img src="docs/ru/hardware.png" alt="Железо"></td>
 </tr>
 <tr>
 <td valign="top"><b>Обзор.</b> Ваш ПК как чертёж, живой график нагрузки, готовность к игре от 0 до 100 и кнопка <b>«Подготовить к игре»</b> — исправляет всё, что можно исправить безопасно.</td>
-<td valign="top"><b>Железо.</b> Частота монитора, заряд устройств, совет по апгрейду, тест мыши, наборы для видеокарты («Тихо», «Холоднее», «Разгон») и кривые вентиляторов.</td>
+<td valign="top"><b>Железо.</b> Частота монитора, заряд мышей, клавиатур и геймпадов, RGB-подсветка, совет по апгрейду, тест мыши, наборы для видеокарты («Тихо», «Холоднее», «Разгон») и кривые вентиляторов.</td>
 </tr>
 </table>
 
 ## Капсула
 
-<p align="center"><img src="docs/capsule.png" width="760" alt="Капсула"></p>
+<p align="center"><img src="docs/ru/capsule.png" width="760" alt="Капсула"></p>
 
 <p align="center"><kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>P</kbd> или мышь к верхнему краю экрана. Во время игры сама не появляется.</p>
 
-## Четыре стиля
+## Пять стилей
 
 <table>
 <tr>
-<td width="50%"><img src="docs/style-graphite.png" alt="Графит"><br><p align="center"><b>Графит</b></p></td>
-<td width="50%"><img src="docs/style-arctic.png" alt="Арктика"><br><p align="center"><b>Арктика</b></p></td>
+<td width="50%"><img src="docs/ru/style-graphite.png" alt="Графит"><br><p align="center"><b>Графит</b></p></td>
+<td width="50%"><img src="docs/ru/style-arctic.png" alt="Арктика"><br><p align="center"><b>Арктика</b></p></td>
 </tr>
 <tr>
-<td><img src="docs/style-cyber.png" alt="Кибер"><br><p align="center"><b>Кибер</b></p></td>
-<td><img src="docs/style-berry.png" alt="Ягода"><br><p align="center"><b>Ягода</b></p></td>
+<td><img src="docs/ru/style-cyber.png" alt="Кибер"><br><p align="center"><b>Кибер</b></p></td>
+<td><img src="docs/ru/style-berry.png" alt="Ягода"><br><p align="center"><b>Ягода</b></p></td>
+</tr>
+<tr>
+<td><img src="docs/ru/style-light.png" alt="Светлая"><br><p align="center"><b>Светлая</b></p></td>
+<td valign="middle"><p align="center">У каждого стиля свои цвета и свой рисунок ПК — а на ноутбуках нарисован ноутбук.</p></td>
 </tr>
 </table>
 
 ## Клипы, скрины, оверлей
 
-<p align="center"><img src="docs/clips.png" alt="Клипы"></p>
+<p align="center"><img src="docs/ru/clips.png" alt="Клипы"></p>
 
 - **Клипы:** <kbd>Alt</kbd>+<kbd>F9</kbd> сохраняет последние минуты; в Dota 2 и CS2 лучшие моменты сохраняются сами; хайлайты всего матча одним видео; сжатие для Discord в один клик.
 - **Скрины:** <kbd>Print Screen</kbd> работает и в играх; <kbd>Shift</kbd>+<kbd>Print Screen</kbd> переводит текст с экрана.
@@ -152,6 +157,12 @@
 <summary><b>А если настройка сделает хуже?</b></summary>
 <br>
 В каждом разделе есть <b>«Вернуть»</b> / <b>«Восстановить»</b>. Для конфигов игр хранится до 10 версий; удаление Axion возвращает настройки Windows.
+</details>
+
+<details>
+<summary><b>Антивирус на VirusTotal отмечает Axion. Это вирус?</b></summary>
+<br>
+Нет. Каждый релиз проверяется на VirusTotal (ссылка — в значке вверху): почти все антивирусы ничего не находят, а один-два отмечают «по сходству» (эвристика). Обычно потому, что в Axion есть поиск майнеров и похитителей Discord и он меняет настройки Windows и Defender, как и положено бустеру. Это ложные срабатывания. SHA-256 установщика в каждом релизе позволяет проверить, что у вас оригинальный файл.
 </details>
 
 <details>
