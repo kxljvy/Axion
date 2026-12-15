@@ -22,6 +22,26 @@
 
 <br>
 
+## What's new in 1.22
+
+<table>
+<tr>
+<td width="44%" valign="middle" align="center"><img src="docs/en/ring.png" width="300" alt="Action circle for files"></td>
+<td valign="top"><b>Action circle for files</b><br>Drag a file in Explorer or on the desktop and, holding the mouse button, press <kbd>Shift</kbd> — a circle appears under the cursor. Release the button on the action you want:<br>• <b>photos</b> — to JPG / PNG / WebP, shrink, <b>remove location</b> (lossless), merge into a PDF;<br>• <b>video and audio</b> — to MP4 / MP3, shrink for Discord, strip metadata;<br>• <b>documents</b> — to PDF (needs LibreOffice).<br>The original is never changed; the result is saved next to it. Off by default, and it doesn't run while a game is running.</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="50%" valign="top"><b>Stutter causes with actions</b><br>The report groups culprits ("in 5 of 19 stutters"), says who they are — antivirus, a Windows service, a suspicious file or a regular program — and puts the fix right there: add games to antivirus exclusions, slow a program down or close it before games.</td>
+<td width="50%" valign="top"><b>Leave alone during games</b><br>Discord, Spotify or anything on your list is never closed, slowed down or blamed for stutters.</td>
+</tr>
+<tr>
+<td valign="top"><b>What Axion changed</b><br>Every change to Windows, the driver and the network in one list with a Restore button; settings can be moved between PCs in a single file.</td>
+<td valign="top"><b>A preset for each game</b><br>Overclock, Quiet or Cooler-without-losing-FPS is applied by itself when a game starts and restored afterwards. Separate Spotify volume in the Capsule, "Save to…" for clips and screenshots.</td>
+</tr>
+</table>
+
 ## What's new in 1.17
 
 <table>
@@ -130,6 +150,7 @@ Requires Windows 10 or 11 (64-bit). NVIDIA, AMD and Intel graphics; laptops get 
 | Screenshot | <kbd>Print Screen</kbd> |
 | Translate text on screen | <kbd>Shift</kbd>+<kbd>Print Screen</kbd> |
 | Overlay on/off | <kbd>Ctrl</kbd>+<kbd>F10</kbd> |
+| Action circle for files | <kbd>Shift</kbd> while dragging a file |
 
 ## Safety
 
